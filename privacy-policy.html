@@ -1,0 +1,180 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Política de Privacidade / Privacy Policy — Timer (Devura)</title>
+  <style>
+    :root {
+      --bg: #f4f6fa;
+      --card: #ffffff;
+      --text: #141820;
+      --muted: #556070;
+      --accent: #1b5ce8;
+      --border: #e0e5ef;
+    }
+    @media (prefers-color-scheme: dark) {
+      :root {
+        --bg: #0b0d12;
+        --card: #151922;
+        --text: #eef1f7;
+        --muted: #9aa4b5;
+        --accent: #6694ff;
+        --border: #272d3a;
+      }
+    }
+    body {
+      margin: 0;
+      padding: 24px 16px;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.6;
+    }
+    main {
+      max-width: 820px;
+      margin: 0 auto;
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 20px;
+      padding: 28px 24px;
+    }
+    h1 { font-size: 1.7rem; margin-top: 0; }
+    h2 { font-size: 1.3rem; margin-top: 28px; color: var(--accent); }
+    h3 { font-size: 1.05rem; margin-top: 18px; margin-bottom: 6px; }
+    .meta {
+      background: var(--bg);
+      border-radius: 12px;
+      padding: 12px 16px;
+      font-size: 0.95rem;
+      margin-bottom: 20px;
+    }
+    .meta p { margin: 4px 0; }
+    ul { padding-left: 20px; }
+    li { margin: 6px 0; }
+    a { color: var(--accent); }
+    hr { border: 0; border-top: 1px solid var(--border); margin: 28px 0; }
+    code {
+      background: var(--bg);
+      padding: 2px 6px;
+      border-radius: 6px;
+      font-size: 0.9em;
+    }
+  </style>
+</head>
+<body>
+  <main>
+    <h1>Política de Privacidade / Privacy Policy — Timer</h1>
+    <div class="meta">
+      <p><strong>Aplicativo / App:</strong> Timer (<code>br.com.devura.timer</code>)</p>
+      <p><strong>Desenvolvedor / Developer:</strong> Devura</p>
+      <p><strong>Contato / Contact:</strong> <a href="mailto:contact.devura@gmail.com">contact.devura@gmail.com</a></p>
+      <p><strong>Última atualização / Last updated:</strong> 2026-12-13</p>
+    </div>
+
+    <section lang="pt-BR">
+      <h2>Português (Brasil)</h2>
+      <p>Esta Política de Privacidade descreve como o desenvolvedor <strong>Devura</strong> trata informações no aplicativo <strong>Timer</strong> (<code>br.com.devura.timer</code>). O aplicativo foi projetado para funcionar <strong>100% offline</strong> e com privacidade total.</p>
+
+      <h3>1. Coleta e compartilhamento de dados</h3>
+      <ul>
+        <li>Nós <strong>não coletamos, armazenamos em servidores externos, compartilhamos, alugamos ou vendemos</strong> quaisquer dados pessoais, identificadores de dispositivo, localização, contatos ou métricas de uso.</li>
+        <li>O aplicativo <strong>não exibe anúncios</strong> e <strong>não utiliza SDKs de terceiros, analytics ou rastreamento</strong>.</li>
+      </ul>
+
+      <h3>2. Acesso à Internet</h3>
+      <ul>
+        <li>O aplicativo <strong>não solicita a permissão <code>android.permission.INTERNET</code></strong>, tornando tecnicamente impossível qualquer transmissão de dados pela rede.</li>
+      </ul>
+
+      <h3>3. Armazenamento local e backup do sistema</h3>
+      <ul>
+        <li>Suas preferências, alarmes, timers, predefinições e estado do cronômetro são salvos exclusivamente no armazenamento interno privado do seu dispositivo (via Android DataStore).</li>
+        <li>Caso você utilize o recurso de <strong>Backup do Google / Android</strong> ativado nas configurações do seu aparelho (<code>allowBackup="true"</code>), o próprio sistema operacional Android pode realizar backup criptografado desses arquivos de preferências locais na sua conta Google pessoal. <strong>Devura não tem qualquer acesso</strong> a esses backups.</li>
+      </ul>
+
+      <h3>4. Arquivos de áudio personalizados</h3>
+      <ul>
+        <li>Se você optar por escolher um áudio do aparelho como toque de alarme ou timer, o aplicativo utiliza apenas o seletor oficial de documentos do sistema Android (<code>ACTION_OPEN_DOCUMENT</code>) para reproduzir o arquivo selecionado localmente, sem copiar, indexar ou enviar seu conteúdo para fora do dispositivo.</li>
+      </ul>
+
+      <h3>5. Retenção e exclusão de dados</h3>
+      <ul>
+        <li>Todos os dados permanecem somente no seu aparelho enquanto o aplicativo estiver instalado. Você pode apagar todos os dados a qualquer momento limpando os dados do aplicativo nas configurações do Android ou desinstalando o <strong>Timer</strong>.</li>
+      </ul>
+
+      <h3>6. Permissões utilizadas e finalidades</h3>
+      <ul>
+        <li><strong>Alarmes exatos (<code>USE_EXACT_ALARM</code> e <code>SCHEDULE_EXACT_ALARM</code> no Android 12):</strong> disparar alarmes e timers no horário exato configurado.</li>
+        <li><strong>Notificações (<code>POST_NOTIFICATIONS</code>):</strong> exibir notificações permanentes com botões de controle para cronômetro, múltiplos timers e lembrete 1 hora antes dos alarmes.</li>
+        <li><strong>Sobrepor a outros apps (<code>SYSTEM_ALERT_WINDOW</code>, opcional):</strong> exibir a mini barra flutuante próxima ao notch ao minimizar o aplicativo, somente quando ativada manualmente pelo usuário nas Configurações.</li>
+        <li><strong>Tela cheia (<code>USE_FULL_SCREEN_INTENT</code>):</strong> exibir a tela de alarme ou timer finalizado quando o dispositivo estiver bloqueado.</li>
+        <li><strong>Serviço em primeiro plano (<code>FOREGROUND_SERVICE</code>, <code>FOREGROUND_SERVICE_SPECIAL_USE</code>, <code>FOREGROUND_SERVICE_MEDIA_PLAYBACK</code>):</strong> manter cronômetro/timers ativos em tempo real e reproduzir o toque do alarme/timer enquanto estiver tocando.</li>
+        <li><strong>Inicialização e energia (<code>RECEIVE_BOOT_COMPLETED</code>, <code>VIBRATE</code>, <code>WAKE_LOCK</code>):</strong> reagendar alarmes e timers após reiniciar o aparelho, vibrar nos alertas e despertar o dispositivo no disparo do alarme.</li>
+      </ul>
+
+      <h3>7. Privacidade de crianças</h3>
+      <p>O aplicativo não coleta dados pessoais de nenhum usuário, incluindo crianças menores de 13 anos.</p>
+
+      <h3>8. Alterações nesta Política de Privacidade</h3>
+      <p>Eventuais atualizações nesta política serão publicadas nesta mesma página, com a data de revisão atualizada no topo do documento.</p>
+
+      <h3>9. Contato</h3>
+      <p>Em caso de dúvidas sobre esta Política de Privacidade, entre em contato com <strong>Devura</strong> pelo e-mail <a href="mailto:contact.devura@gmail.com">contact.devura@gmail.com</a>.</p>
+    </section>
+
+    <hr />
+
+    <section lang="en">
+      <h2>English</h2>
+      <p>This Privacy Policy explains how developer <strong>Devura</strong> handles information in the <strong>Timer</strong> app (<code>br.com.devura.timer</code>). The app is engineered to work <strong>100% offline</strong> with privacy by design.</p>
+
+      <h3>1. Data collection and sharing</h3>
+      <ul>
+        <li>We <strong>do not collect, transmit, store on external servers, share, or sell</strong> any personal data, device identifiers, location data, contacts, or usage analytics.</li>
+        <li>The app <strong>contains no ads</strong> and <strong>includes no third-party analytics, telemetry, or tracking SDKs</strong>.</li>
+      </ul>
+
+      <h3>2. Network access</h3>
+      <ul>
+        <li>The app <strong>does not request <code>android.permission.INTERNET</code></strong>, making any external network transmission technically impossible.</li>
+      </ul>
+
+      <h3>3. Local storage and Android Auto Backup</h3>
+      <ul>
+        <li>Your settings, alarms, timers, presets, and active stopwatch state are stored exclusively in your device's private internal storage (via Android DataStore).</li>
+        <li>If you have <strong>Android / Google Backup</strong> enabled in your device settings (<code>allowBackup="true"</code>), the Android operating system itself may back up those local preference files in encrypted form to your personal Google account. <strong>Devura has zero access</strong> to those backups.</li>
+      </ul>
+
+      <h3>4. Custom audio files</h3>
+      <ul>
+        <li>If you choose a custom audio file from your device as an alarm or timer ringtone, the app uses Android's official document picker (<code>ACTION_OPEN_DOCUMENT</code>) solely to play the selected file locally, without copying or transmitting its contents off your device.</li>
+      </ul>
+
+      <h3>5. Data retention and deletion</h3>
+      <ul>
+        <li>All data stays solely on your device while the app is installed. You can delete all stored data at any time by clearing the app's storage in Android Settings or uninstalling <strong>Timer</strong>.</li>
+      </ul>
+
+      <h3>6. Permissions used and purposes</h3>
+      <ul>
+        <li><strong>Exact alarms (<code>USE_EXACT_ALARM</code>, and <code>SCHEDULE_EXACT_ALARM</code> on Android 12):</strong> fire alarms and countdown timers at the exact scheduled time.</li>
+        <li><strong>Notifications (<code>POST_NOTIFICATIONS</code>):</strong> display ongoing notifications with quick controls for stopwatch, multiple timers, and 1-hour pre-alarm reminders.</li>
+        <li><strong>Display over other apps (<code>SYSTEM_ALERT_WINDOW</code>, optional):</strong> display the floating notch mini bar when minimizing the app, only when explicitly enabled by the user in Settings.</li>
+        <li><strong>Full-screen alerts (<code>USE_FULL_SCREEN_INTENT</code>):</strong> display the ringing screen over the lock screen when an alarm or timer finishes.</li>
+        <li><strong>Foreground services (<code>FOREGROUND_SERVICE</code>, <code>FOREGROUND_SERVICE_SPECIAL_USE</code>, <code>FOREGROUND_SERVICE_MEDIA_PLAYBACK</code>):</strong> keep live stopwatch/timer controls active and play alarm/timer audio continuously while ringing.</li>
+        <li><strong>Boot &amp; device wake (<code>RECEIVE_BOOT_COMPLETED</code>, <code>VIBRATE</code>, <code>WAKE_LOCK</code>):</strong> restore scheduled alarms after device reboot, vibrate on alerts, and wake the device when an alarm triggers.</li>
+      </ul>
+
+      <h3>7. Children's privacy</h3>
+      <p>The app does not collect personal information from anyone, including children under 13 years of age.</p>
+
+      <h3>8. Changes to this Privacy Policy</h3>
+      <p>Any updates to this policy will be published at this same URL with an updated revision date at the top.</p>
+
+      <h3>9. Contact</h3>
+      <p>For any questions regarding this Privacy Policy, please contact <strong>Devura</strong> at <a href="mailto:contact.devura@gmail.com">contact.devura@gmail.com</a>.</p>
+    </section>
+  </main>
+</body>
+</html>
